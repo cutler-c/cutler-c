@@ -13,12 +13,8 @@ I’m a medical student at UTMB. I studied linguistics at Emory and earned an MS
 
 ### 🌿 currently
 
-```text
-studying   medicine at UTMB
-writing    at the intersection of medical
-           ethics and environmental stewardship
-exploring  dermatology and botanical
-           therapeutics
-```
+- Studying medicine at UTMB
+- Writing at the intersection of medical ethics and environmental stewardship
+- Exploring dermatology and botanical therapeutics
 
 [Website](https://cutlercannon.com/) · [LinkedIn](https://www.linkedin.com/in/cutlercannon)
