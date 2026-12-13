@@ -7,7 +7,9 @@
   <img alt="What plants can teach medicine." src="https://raw.githubusercontent.com/cutler-c/cutler-c/main/assets/profile-tagline.svg" width="414" height="43">
 </picture>
 
-I’m a medical student at UTMB with a background in linguistics and ethnobotany.
+### about
+
+I’m a medical student at UTMB. I studied linguistics at Emory and earned an MSc in Ethnobotany at the University of Kent. That path shapes the questions I ask in medicine, especially how communities pass on knowledge about medicinal plants and what evidence clinicians need to understand the remedies patients use.
 
 ### 🌿 currently
 
