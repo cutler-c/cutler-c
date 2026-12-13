@@ -2,6 +2,8 @@
 
 ---
 
+![What plants can teach medicine.](assets/profile-tagline.svg)
+
 I’m a medical student at UTMB with a background in linguistics and ethnobotany.
 
 ### 🌿 currently
