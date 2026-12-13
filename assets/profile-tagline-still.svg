@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="414" height="43" viewBox="0 0 414 43" role="img" aria-labelledby="tagline">
+  <title id="tagline">What plants can teach medicine.</title>
+  <rect x=".5" y=".5" width="413" height="42" rx="7" fill="#e8eee1" stroke="#96a68e"/>
+  <defs><clipPath id="type-window"><rect id="type-clip" x="16" y="4" width="373" height="34"/></clipPath></defs>
+  <text x="16" y="28" fill="#294636" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="18" textLength="372" lengthAdjust="spacingAndGlyphs" clip-path="url(#type-window)">What plants can teach medicine.</text>
+</svg>
